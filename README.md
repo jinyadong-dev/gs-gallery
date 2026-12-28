@@ -30,7 +30,7 @@ GS Gallery 是一个面向「谷硅科学家」用户的对网站页，用来展
 ## 直接体验
 
 - Gallery 主页：`https://jinyadong-dev.github.io/gs-gallery/`
-- SEND POC0 质检看板：`https://jinyadong-dev.github.io/poc0-send-middle-layer/`（案例 05 卡片内可直接跳转，看板与明细页互相链接）
+- SEND POC0 质检看板：`https://jinyadong-dev.github.io/gs_modm_poc/`（案例 05 卡片内可直接跳转，看板与明细页互相链接）
 - 气象设备动态展示台：`https://jinyadong-dev.github.io/gs-weather-dashboard/`（案例 07 卡片内可直接跳转，100 组动态观测数据演示）
 
 ## 技术要点
